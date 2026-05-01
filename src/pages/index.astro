@@ -1,5 +1,6 @@
 ---
-
+import "../styles/global.css";
+import AnimatedText from "@/components/animated-text";
 ---
 
 <html lang="en">
@@ -9,9 +10,11 @@
 		<link rel="icon" href="/favicon.ico" />
 		<meta name="viewport" content="width=device-width" />
 		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
+		<title>Mocean</title>
 	</head>
 	<body>
-		<h1>Astro</h1>
+    <div class="h-screen grid place-items-center">
+      <AnimatedText client:only />
+    </div>
 	</body>
 </html>
